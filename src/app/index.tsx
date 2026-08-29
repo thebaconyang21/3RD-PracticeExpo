@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from "react-native";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.text}>Boarding House App — Phase 2 ✅</Text>
+      <Text style={styles.text}>Boarding House App — Phase 2</Text>
       <Text style={styles.subtext}>
         Folder structure ready. Navigation comes next.
       </Text>
