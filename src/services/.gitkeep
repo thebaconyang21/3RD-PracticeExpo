@@ -1,0 +1,1 @@
+one file per feature (authService.ts, roomService.ts...) that talks to the API, so screens never call fetch directly (Phase 31)
